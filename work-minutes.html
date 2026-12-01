@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コードの宣言。日本語が文字化けしないように必ず先頭に置く -->
+  <meta charset="UTF-8">
+  <!-- スマホで画面幅に合わせて表示するための設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>議事録のまとめ（AIへの頼み方とチェック表） | AI sodate lab</title>
+  <meta name="description" content="話し言葉のままの会議の文字起こしを、AIで「決まったこと・宿題・期限」がひと目でわかる議事録にする仕組みの見本です。ChatGPT・Gemini・Claudeで使える指示文、Wordの議事録テンプレート、AIのまちがいを見つけるチェック表をセットにしました。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI sodate lab">
+  <meta property="og:title" content="議事録のまとめ（AIへの頼み方とチェック表） | AI sodate lab">
+  <meta property="og:description" content="話し言葉のままの会議の文字起こしを、AIで「決まったこと・宿題・期限」がひと目でわかる議事録にする仕組みの見本です。ChatGPT・Gemini・Claudeで使える指示文、Wordの議事録テンプレート、AIのまちがいを見つけるチェック表をセットにしました。">
+  <meta property="og:url" content="https://ai-sodate.github.io/work-minutes.html">
+  <meta property="og:image" content="https://ai-sodate.github.io/img/works/mn-og.jpg">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="議事録のまとめ（AIへの頼み方とチェック表） | AI sodate lab">
+  <meta name="twitter:description" content="話し言葉のままの会議の文字起こしを、AIで「決まったこと・宿題・期限」がひと目でわかる議事録にする仕組みの見本です。ChatGPT・Gemini・Claudeで使える指示文、Wordの議事録テンプレート、AIのまちがいを見つけるチェック表をセットにしました。">
+  <meta name="twitter:image" content="https://ai-sodate.github.io/img/works/mn-og.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Googleフォント（丸ゴシック・等幅） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <!-- 見た目はすべてこのCSSファイルに書く -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        <span>AI sodate lab<small>AI × IT × MONOZUKURI</small></span>
+      </a>
+      <!-- スマホのときだけ表示するメニューボタン -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-icon"></span><span class="visually-hidden">メニュー</span>
+      </button>
+      <nav class="global-nav" id="global-nav">
+        <a href="index.html">HOME</a>
+        <a href="works.html" aria-current="page">WORKS</a>
+        
+        <a href="manga.html">MANGA</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="work">
+      <header class="page-hero">
+        <div class="container page-hero-inner">
+          <a class="back-link" href="works.html">← 制作実績一覧へ戻る</a>
+          <p class="breadcrumb"><a href="index.html">HOME</a> / <a href="works.html">WORKS</a> / <a href="works.html">AI活用</a></p>
+          <p class="state">見本ファイルつき</p>
+          <h1>議事録のまとめ（AIへの頼み方とチェック表）</h1>
+          <p class="lead">会議の文字起こしを貼るだけで、AIが「決まったこと・宿題・期限」に分けた議事録を作る仕組みです。話の途中で変わった決定は最後の内容だけを書き、わからないところは【要確認】と残すように指示しています。AIのまちがいを人が見つけるためのチェック表と、Wordのテンプレートもセットにしました。</p>
+          <ul class="tags"><li>AI活用</li><li>議事録</li><li>業務効率化</li></ul>
+        </div>
+      </header>
+
+      <div class="container work-body">
+        <figure class="shot">
+          <img src="img/works/mn-og.jpg" alt="話し言葉の会議メモと、それをまとめた議事録の見本" width="1280" height="670">
+          <figcaption>話し言葉のメモから、決まった形の議事録へ</figcaption>
+        </figure>
+
+        <aside class="work-meta">
+          <dl>
+            <dt>形式</dt><dd>AIへの指示文（テキスト）＋議事録の見本とテンプレート（Word）＋確認チェック表（Word）</dd>
+            <dt>規模</dt><dd>見本：30分・5人の店舗会議、決まったこと5つ・宿題4つ・途中で変わった決定4か所</dd>
+            <dt>制作時間</dt><dd>指示文・見本・チェック表の作成とAIでの確認まで約1時間（AIと一緒に作成）</dd>
+            <dt>カテゴリ</dt><dd>AI活用</dd>
+          </dl>
+        </aside>
+
+        <div class="work-text">
+          <section>
+            <h2>想定した依頼</h2>
+            <p>「会議のたびに議事録を書くのに1時間かかる。録音の文字起こしはあるが、話があちこちに飛んでいて読みにくい。AIを使って早く作れるようにしたい。社内のだれでも同じ形で作れるようにしてほしい」。小さな会社・お店・団体の事務担当からのご相談を想定して作りました。</p>
+          </section>
+
+          <section>
+            <h2>作ったもの</h2>
+            <p>架空のお店「カフェ ひだまり」の店舗会議（30分・5人）を題材にしました。元のメモは、録音をそのまま文字にした話し言葉です。</p>
+            <ul>
+              <li><strong>AIへの頼み方（指示文）：</strong>メモの上に貼って送るだけ。ChatGPT・Gemini・Claude のどれでも使える</li>
+              <li><strong>議事録の見本とテンプレート（Word）：</strong>会議名・決まったこと・宿題（担当・やること・期限）・決まらなかったこと・次回</li>
+              <li><strong>確認チェック表：</strong>名前・数字・日付・途中で変わった決定など、AIがまちがえやすいところを元のメモと照らす</li>
+            </ul>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/mn-before-after.jpg" alt="左は話し言葉の会議の文字起こしで、途中で変わった数字や日付に印がついている。右はAIでまとめた議事録で、決まったこと5つと、担当・やること・期限の表" width="1600" height="900" loading="lazy">
+              <figcaption>左：元の文字起こし（赤は途中でやめた案、黄色は最後の決定）　右：まとめた議事録</figcaption>
+            </figure>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/mn-flow.jpg" alt="使い方の4つの手順。1 文字起こし・メモ、2 指示文と一緒にAIへ、3 チェック表で確かめる、4 共有する" width="1400" height="310" loading="lazy">
+              <figcaption>使い方：貼って送る → 人が確かめる → 共有</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>AIへの頼み方（指示文）</h2>
+            <p>「メモにないことは書かない」「途中で変わったことは最後の決定だけ」「わからないことは【要確認】」を、はっきり指示しています。最後に「途中で変わったところ」の一覧も出させて、人が確かめやすくしています。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/mn-prompt.jpg" alt="AIへの指示文。守ること5つと、議事録の形（見出しの順番）、途中で変わったところを一覧で出す指示" width="1000" height="1080" loading="lazy">
+              <figcaption>指示文：守ること5つと、議事録の形を決めておく</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>AIで試した結果</h2>
+            <p>無料版のChatGPTに、見本のメモと指示文をそのまま貼って試しました。先に決めておいた正解と1つずつ照らし合わせると、すべて合っていました。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/mn-result.jpg" alt="ChatGPT無料版で試した結果。決まったこと5つ、宿題4つ、途中で変わった決定4か所がすべて正しく、メモにないことは足しておらず、次回の場所は要確認にしていた" width="1500" height="330" loading="lazy">
+              <figcaption>決まったこと・宿題・途中で変わった決定（28日・550円・12月2日・1,150円）がすべて正しかった</figcaption>
+            </figure>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/mn-minutes.jpg" alt="仕上げた議事録の見本（Word・A4 1枚）" width="806" height="879" loading="lazy">
+              <figcaption>仕上げた議事録（Word・A4 1枚）。空欄のテンプレートもつけた</figcaption>
+            </figure>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/mn-check.jpg" alt="確認チェック表。名前・数字・日付と曜日・途中で変わった決定・ないことが書かれていないか・抜けがないかの6項目と、この見本で変わる前と後の一覧" width="797" height="560" loading="lazy">
+              <figcaption>確認チェック表：共有する前に、元のメモと照らす6項目</figcaption>
+            </figure>
+            <p><a class="btn btn-ghost" href="downloads/minutes-sample.zip" download>見本のファイルをダウンロード（指示文・会議メモ・議事録の見本とテンプレート・チェック表）</a></p>
+          </section>
+
+          <section>
+            <h2>工夫した点</h2>
+            <ol>
+              <li><strong>AIがまちがえやすい形でためす：</strong>見本のメモに「途中で決定が変わる場面」を4か所入れ、最後の決定だけを正しく書けるかを確かめました。</li>
+              <li><strong>AIに「わからない」と言わせる：</strong>メモにないことは書かせず、はっきりしないところは【要確認】として残させます。勝手に話を作らないようにするためです。</li>
+              <li><strong>最後は人が確かめる：</strong>AIに「途中で変わったところ」を一覧で出させ、チェック表と合わせて、人が短い時間で確かめられるようにしました。</li>
+              <li><strong>だれでも同じ形に：</strong>見出しの順番と宿題の表の形を指示文で決めているので、作る人が変わっても同じ議事録になります。</li>
+            </ol>
+          </section>
+
+          <section>
+            <h2>規模と制作時間</h2>
+            <ul>
+              <li>指示文1つ、議事録の見本とテンプレート（Word）、確認チェック表、見本の会議メモ</li>
+              <li>制作：指示文・見本・チェック表の作成とAIでの確認まで <strong>約1時間</strong>（AIと一緒に作成）</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>こんなご依頼にも対応できます</h2>
+            <ul>
+              <li>議事録・日報・報告書など、毎回同じ形の文書をAIで早く作れるようにしたい</li>
+              <li>社内でAIを使うときの指示文（ひな形）と、確かめ方のルールを作りたい</li>
+              <li>今の議事録の形に合わせて、AIへの頼み方を整えたい</li>
+            </ul>
+            <p><a class="btn btn-primary" href="contact.html">この作品について相談する</a></p>
+          </section>
+
+          <section>
+            <h2>注意</h2>
+            <p class="note-small">お店の名前・会議の内容・出席者はすべて架空の見本です。AIの答えは毎回少しずつ変わるため、共有する前に必ず人が確かめてください。社外秘の内容をAIに貼るときは、会社のルールに従ってください。</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="container work-nav">
+        <a class="btn btn-ghost" href="works.html">← 制作実績一覧へ戻る</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- ===== フッター ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav><a href="index.html">HOME</a><a href="works.html">WORKS</a><a href="manga.html">MANGA</a><a href="contact.html">CONTACT</a></nav>
+      <small>&copy; 2026 AI sodate lab</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
