@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コードの宣言。日本語が文字化けしないように必ず先頭に置く -->
+  <meta charset="UTF-8">
+  <!-- スマホで画面幅に合わせて表示するための設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>会議のメモを、AIで読みやすい議事録にしてみた | AI sodate lab</title>
+  <meta name="description" content="架空のカフェの会議メモをChatGPTに渡して、議事録にしてもらった体験談。ひと言だけの頼み方と、守ってほしいことを伝えた頼み方の違い、使う前に確かめたいことを紹介します。">
+  <!-- SNSでリンクを共有したときのカード表示（OGP / Twitterカード） -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI sodate lab">
+  <meta property="og:title" content="会議のメモを、AIで読みやすい議事録にしてみた | AI sodate lab">
+  <meta property="og:description" content="架空のカフェの会議メモをChatGPTに渡して、議事録にしてもらった体験談。ひと言だけの頼み方と、守ってほしいことを伝えた頼み方の違い、使う前に確かめたいことを紹介します。">
+  <meta property="og:url" content="https://ai-sodate.github.io/article-minutes.html">
+  <meta property="og:image" content="https://ai-sodate.github.io/img/articles/article-minutes-thumb.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="会議のメモを、AIで読みやすい議事録にしてみた | AI sodate lab">
+  <meta name="twitter:description" content="架空のカフェの会議メモをChatGPTに渡して、議事録にしてもらった体験談。ひと言だけの頼み方と、守ってほしいことを伝えた頼み方の違い、使う前に確かめたいことを紹介します。">
+  <meta name="twitter:image" content="https://ai-sodate.github.io/img/articles/article-minutes-thumb.png">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Googleフォント（丸ゴシック・等幅） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <!-- 見た目はすべてこのCSSファイルに書く -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        <span>AI sodate lab<small>AI × IT × MONOZUKURI</small></span>
+      </a>
+      <!-- スマホのときだけ表示するメニューボタン -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-icon"></span><span class="visually-hidden">メニュー</span>
+      </button>
+      <nav class="global-nav" id="global-nav">
+        <a href="index.html">HOME</a>
+        <a href="works.html" aria-current="page">WORKS</a>
+        <a href="manga.html">MANGA</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <header class="page-hero">
+        <div class="container page-hero-inner">
+          <a class="back-link" href="works.html#writing">← 制作実績一覧へ戻る</a>
+          <p class="breadcrumb"><a href="index.html">HOME</a> / <a href="works.html">WORKS</a> / <a href="works.html#writing">ライティング</a></p>
+          <p class="state">2026.12.04 公開</p>
+          <h1>会議のメモを、AIで読みやすい議事録にしてみた</h1>
+          <p class="lead">会議のメモをChatGPTに渡して、読みやすい議事録にしてもらいました。</p>
+          <ul class="tags"><li>ライティング</li><li>AI活用</li></ul>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="container prose">
+        <figure class="shot" style="grid-area: auto">
+          <img src="img/articles/article-minutes-thumb.png" alt="会議のメモを、AIで読みやすい議事録にしてみた" width="1280" height="670">
+        </figure>
+        <section>
+          <h2>はじめに</h2>
+          <p>会議のあとの議事録づくりは、意外と時間がかかります。話したことをそのまま書くのではなく、主旨を押さえて上手に要約しないといけないからです。そこで今回は、会議のメモをAIに渡して、読みやすい議事録にしてもらいました。ひと言だけの頼み方と、工夫した頼み方の2通りで、ChatGPTに試しています。</p>
+        </section>
+        <section>
+          <h2>使った会議メモ</h2>
+          <p>使ったのは、架空のカフェの店舗会議を、録音から文字にしたメモです。店長、社員、パート、アルバイトの5人が、年末の営業や冬の新メニュー、アルバイトの募集について話しています。架空ですが、パートもアルバイトも発言できる、いいお店です。数字が飛び交い、途中で決まったことが変わるので、文字に起こさないと結論を覚えきれないと思います。</p>
+          <figure class="shot" style="grid-area: auto; margin-top: 16px">
+            <img src="img/articles/mn-fig2-memo.png" alt="使った会議メモ（架空）" width="1280" height="670" loading="lazy">
+            <figcaption>使った会議メモ（架空）</figcaption>
+          </figure>
+        </section>
+        <section>
+          <h2>ひと言だけで頼んでみた</h2>
+          <p>1回目は「この会議メモを議事録にしてください。」とだけ書いて、メモを貼りました。適当な指示ですが、話題ごとに見出しをつけて、うまくまとめてくれました。年末の営業を「30日まで」から「28日まで」に変えたところも、最後の決定で書けています。宿題も、担当と期限の表になっていました。もっと簡潔にできそうですが、十分な出来です。</p>
+          <figure class="shot" style="grid-area: auto; margin-top: 16px">
+            <img src="img/articles/mn-fig3-simple.png" alt="ひと言だけで頼んでみた" width="1280" height="670" loading="lazy">
+            <figcaption>ひと言だけで頼んでみた</figcaption>
+          </figure>
+        </section>
+        <section>
+          <h2>頼み方を工夫してみた</h2>
+          <p>2回目は、議事録の形と、守ってほしいことを伝えました。「メモにないことは書かない」「途中で変わったことは最後の決定だけ書く」「はっきりしないことは【要確認】と書く」などです。すると、宿題が1つずつ細かく分かれ、確認が必要なところも示してくれました。途中で変わったところ4つの一覧も、すべて正しく出ています。1回目より、よりよくなったと思います。</p>
+          <figure class="shot" style="grid-area: auto; margin-top: 16px">
+            <img src="img/articles/mn-fig4-compare.png" alt="頼み方を工夫してみた" width="1280" height="670" loading="lazy">
+            <figcaption>頼み方を工夫してみた</figcaption>
+          </figure>
+        </section>
+        <section>
+          <h2>気をつけたこと</h2>
+          <p>AIの議事録は、元のメモと見比べてから使うのが安心です。特に、名前や数字、日付、曜日、途中で変わった決定は、まちがえると困るところです。本物の会議メモを使うときは、名前や社外秘の内容を隠してから渡しましょう。そして本当なら、決まったことと宿題は、会議の終わりに読み上げて、みんなで確認するのがより良いと思います。</p>
+          <figure class="shot" style="grid-area: auto; margin-top: 16px">
+            <img src="img/articles/mn-fig5-care.png" alt="気をつけたこと" width="1280" height="670" loading="lazy">
+            <figcaption>気をつけたこと</figcaption>
+          </figure>
+        </section>
+        <section>
+          <h2>まとめ</h2>
+          <p>ひと言だけの頼み方でも、AIは十分に使える議事録を作ってくれました。頼み方を工夫すると、毎回同じ形で、確認が必要なところまで教えてくれます。議事録づくりの時間を、ぐっと短くできそうです。今回の頼み方（指示文）と議事録の見本は、WORKSの作品ページ<a href="work-minutes.html">「議事録のまとめ」</a>でも紹介しています。気になる方は、ぜひのぞいてみてください。</p>
+        </section>
+
+        <section>
+          <h2>制作メモ</h2>
+          <p class="note-small">段落の構成と文章の下書きはAI（Claude）と作り、各段落に自分の感想を入れて、1段落ずつ確認・修正しました。図もAIと一緒に作っています。</p>
+        </section>
+        </div>
+      </section>
+
+      <div class="container work-nav">
+        <a class="btn btn-ghost" href="works.html#writing">← 制作実績一覧へ戻る</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- ===== フッター ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav><a href="index.html">HOME</a><a href="works.html">WORKS</a><a href="manga.html">MANGA</a><a href="contact.html">CONTACT</a></nav>
+      <small>&copy; 2026 AI sodate lab</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
