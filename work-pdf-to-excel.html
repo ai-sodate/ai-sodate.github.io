@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コードの宣言。日本語が文字化けしないように必ず先頭に置く -->
+  <meta charset="UTF-8">
+  <!-- スマホで画面幅に合わせて表示するための設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDFの注文書をExcelにまとめるツール（Python） | AI sodate lab</title>
+  <meta name="description" content="取引先から届くPDFの注文書を一度に読み取り、1つのExcelにまとめるツールの見本です。書き方のちがう3種類の注文書に対応し、合計が合わないPDFや読み取れないPDFは「確認が必要」シートに理由つきで出します。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI sodate lab">
+  <meta property="og:title" content="PDFの注文書をExcelにまとめるツール（Python） | AI sodate lab">
+  <meta property="og:description" content="取引先から届くPDFの注文書を一度に読み取り、1つのExcelにまとめるツールの見本です。書き方のちがう3種類の注文書に対応し、合計が合わないPDFや読み取れないPDFは「確認が必要」シートに理由つきで出します。">
+  <meta property="og:url" content="https://ai-sodate.github.io/work-pdf-to-excel.html">
+  <meta property="og:image" content="https://ai-sodate.github.io/img/works/pe-og.jpg">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PDFの注文書をExcelにまとめるツール（Python） | AI sodate lab">
+  <meta name="twitter:description" content="取引先から届くPDFの注文書を一度に読み取り、1つのExcelにまとめるツールの見本です。書き方のちがう3種類の注文書に対応し、合計が合わないPDFや読み取れないPDFは「確認が必要」シートに理由つきで出します。">
+  <meta name="twitter:image" content="https://ai-sodate.github.io/img/works/pe-og.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Googleフォント（丸ゴシック・等幅） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <!-- 見た目はすべてこのCSSファイルに書く -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        <span>AI sodate lab<small>AI × IT × MONOZUKURI</small></span>
+      </a>
+      <!-- スマホのときだけ表示するメニューボタン -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-icon"></span><span class="visually-hidden">メニュー</span>
+      </button>
+      <nav class="global-nav" id="global-nav">
+        <a href="index.html">HOME</a>
+        <a href="works.html" aria-current="page">WORKS</a>
+        
+        <a href="manga.html">MANGA</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="work">
+      <header class="page-hero">
+        <div class="container page-hero-inner">
+          <a class="back-link" href="works.html">← 制作実績一覧へ戻る</a>
+          <p class="breadcrumb"><a href="index.html">HOME</a> / <a href="works.html">WORKS</a> / <a href="works.html">Excel・データ整理</a></p>
+          <p class="state">見本ファイルつき</p>
+          <h1>PDFの注文書をExcelにまとめるツール（Python）</h1>
+          <p class="lead">取引先から届くPDFの注文書を、1枚ずつ見ながらExcelに打ちこむ作業をなくすツールです。フォルダにPDFを入れて「実行.bat」をダブルクリックするだけで、30枚の注文書が1つのExcelにまとまります。書き方のちがう注文書にも対応し、合計が合わないものは理由つきで知らせます。</p>
+          <ul class="tags"><li>Excel・データ整理</li><li>Python</li><li>業務効率化</li></ul>
+        </div>
+      </header>
+
+      <div class="container work-body">
+        <figure class="shot">
+          <img src="img/works/pe-og.jpg" alt="3種類の注文書PDFから、1つのExcelの表にまとめるイメージ" width="1280" height="670">
+          <figcaption>書き方のちがう注文書PDFを、一度に1つの表へ</figcaption>
+        </figure>
+
+        <aside class="work-meta">
+          <dl>
+            <dt>形式</dt><dd>Pythonのツール（Windowsで「実行.bat」をダブルクリック）＋まとめたExcel＋使い方（A4・1枚）</dd>
+            <dt>規模</dt><dd>注文書PDF 30枚（3種類の様式・6社）、明細 117行、Excel 4シート</dd>
+            <dt>制作時間</dt><dd>見本データ・ツール・確認まで約1時間（AIと一緒に作成）</dd>
+            <dt>カテゴリ</dt><dd>Excel・データ整理</dd>
+          </dl>
+        </aside>
+
+        <div class="work-text">
+          <section>
+            <h2>想定した依頼</h2>
+            <p>「取引先からPDFの注文書が毎月50枚ほど届く。日付・取引先・品名・数量・金額を1枚ずつ見ながらExcelに打っていて、半日かかるうえに打ちまちがいもある。フォルダに入れたPDFを一度に読み取って、1つの表にまとめてほしい」。卸・製造・小売の事務担当の方からのご相談を想定して作りました。</p>
+          </section>
+
+          <section>
+            <h2>作ったもの</h2>
+            <p>架空の焼き菓子店「ひだまり工房」が、カフェや雑貨店など6社から受け取る注文書を題材にしました。取引先によって注文書の様式がちがい、言葉・日付の書き方・列の順番もばらばらです。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pe-pdfs.jpg" alt="3種類の注文書。様式Aは注文番号と西暦、様式Bは発注No.とスラッシュの日付で単価と数量の順番が逆、様式Cは伝票番号と和暦で金額に円マークつき" width="1800" height="600" loading="lazy">
+              <figcaption>取引先ごとに様式がちがう注文書（3種類）</figcaption>
+            </figure>
+            <p>これを読み取って、1つのExcelにまとめます。</p>
+            <ul>
+              <li><strong>明細：</strong>1行＝1品目。注文番号・注文日・取引先・品名・数量・単価・金額・納品希望日・元のファイル名</li>
+              <li><strong>注文ごと：</strong>1行＝1注文。明細の合計と、PDFに書かれた合計をならべて表示</li>
+              <li><strong>集計：</strong>取引先別・品名別の数量と金額（Excelの関数で計算）</li>
+              <li><strong>確認が必要：</strong>読み取れなかったPDF、合計が合わないPDFを理由つきで一覧に</li>
+            </ul>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pe-excel.jpg" alt="まとめたExcelの明細シート。注文番号、注文日、取引先、品名、数量、単価、金額、納品希望日が1行ずつ並んでいる" width="1500" height="470" loading="lazy">
+              <figcaption>「明細」シート：日付や品名の書き方もそろえて1つの表に</figcaption>
+            </figure>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pe-summary.jpg" alt="集計シート。取引先別の注文数と金額、品名別の数量と金額、取引先別の金額の棒グラフ" width="1700" height="440" loading="lazy">
+              <figcaption>「集計」シート：取引先別・品名別の金額がすぐわかる</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>「確認が必要」の仕組み</h2>
+            <p>読み取りを全部ツールまかせにせず、人が見るべきところだけを知らせます。見本には、明細を足すと合計が合わない注文書と、紙をスキャンした画像のPDFを1枚ずつ入れています。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pe-check.jpg" alt="明細を足すと94,800円なのに合計が96,000円と書かれた注文書と、それを知らせる確認が必要シート" width="1600" height="400" loading="lazy">
+              <figcaption>合計が合わないPDF・読めないPDFは、理由つきで「確認が必要」に</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>使い方</h2>
+            <p>はじめに一度だけPythonを入れれば、あとはダブルクリックだけです。読み取りに使う部品は、はじめて動かしたときに自動で入ります。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pe-howto.jpg" alt="使い方の4つの手順。1 PDFを注文書フォルダに入れる、2 実行.batをダブルクリック、3 Excelが開く、4 確認が必要だけ見る" width="1500" height="330" loading="lazy">
+              <figcaption>PDFを入れて、ダブルクリックするだけ</figcaption>
+            </figure>
+            <p><a class="btn btn-ghost" href="downloads/pdf-to-excel-sample.zip" download>見本のファイルをダウンロード（ツール一式・見本の注文書PDF30枚・まとめたExcel、架空のデータ）</a></p>
+          </section>
+
+          <section>
+            <h2>工夫した点</h2>
+            <ol>
+              <li><strong>様式がちがっても読める：</strong>「注文番号・発注No.・伝票番号」のように、同じ意味の言葉を目印にして探します。新しい取引先の様式も、目印の言葉を足すだけで対応できます。</li>
+              <li><strong>書き方をそろえる：</strong>西暦・スラッシュ・和暦の日付、全角と半角、「¥」や「円」のつき方、取引先ごとの品名の書き方のちがいを、1つの形にそろえます。</li>
+              <li><strong>まちがいに気づける：</strong>「数量×単価＝金額」と「明細の合計＝PDFの合計」を1枚ずつ確かめ、合わないものは黄色の行と理由で知らせます。</li>
+              <li><strong>正しさを確かめた：</strong>見本の注文書を作るときに正しい答えも作り、読み取った結果と照らし合わせました。780か所すべて一致しています。</li>
+            </ol>
+          </section>
+
+          <section>
+            <h2>規模と制作時間</h2>
+            <ul>
+              <li>注文書PDF 30枚（3種類の様式・6社）、明細 117行、Excel 4シート、使い方1枚</li>
+              <li>制作：見本データ・ツール・確認まで <strong>約1時間</strong>（AIと一緒に作成）</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>こんなご依頼にも対応できます</h2>
+            <ul>
+              <li>注文書・請求書・納品書など、PDFで届く書類の内容をExcelに集めたい</li>
+              <li>毎月の手入力の作業を、ボタン1つで終わるようにしたい</li>
+              <li>取引先ごとに書類の形がちがって、まとめるのに時間がかかっている</li>
+            </ul>
+            <p><a class="btn btn-primary" href="contact.html">この作品について相談する</a></p>
+          </section>
+
+          <section>
+            <h2>注意</h2>
+            <p class="note-small">注文書・取引先・品名・金額はすべて架空の見本です。文字を選べるPDFが対象で、紙をスキャンした画像のPDFは「確認が必要」に出して手で入力する形にしています。ツールはWindowsとPythonで動きます。</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="container work-nav">
+        <a class="btn btn-ghost" href="works.html">← 制作実績一覧へ戻る</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- ===== フッター ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav><a href="index.html">HOME</a><a href="works.html">WORKS</a><a href="manga.html">MANGA</a><a href="contact.html">CONTACT</a></nav>
+      <small>&copy; 2026 AI sodate lab</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
