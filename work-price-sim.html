@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コードの宣言。日本語が文字化けしないように必ず先頭に置く -->
+  <meta charset="UTF-8">
+  <!-- スマホで画面幅に合わせて表示するための設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>料金シミュレーター（Webページ） | AI sodate lab</title>
+  <meta name="description" content="ハウスクリーニングのお店の、料金の目安がその場でわかるWebページの見本です。場所を選ぶだけで、セット割・平日割・出張費をふくめた合計と内訳を表示。選んだ内容をコピーして問い合わせにも使えます。実際に動かせるデモつき。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI sodate lab">
+  <meta property="og:title" content="料金シミュレーター（Webページ） | AI sodate lab">
+  <meta property="og:description" content="ハウスクリーニングのお店の、料金の目安がその場でわかるWebページの見本です。場所を選ぶだけで、セット割・平日割・出張費をふくめた合計と内訳を表示。選んだ内容をコピーして問い合わせにも使えます。実際に動かせるデモつき。">
+  <meta property="og:url" content="https://ai-sodate.github.io/work-price-sim.html">
+  <meta property="og:image" content="https://ai-sodate.github.io/img/works/ps-og.jpg">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="料金シミュレーター（Webページ） | AI sodate lab">
+  <meta name="twitter:description" content="ハウスクリーニングのお店の、料金の目安がその場でわかるWebページの見本です。場所を選ぶだけで、セット割・平日割・出張費をふくめた合計と内訳を表示。選んだ内容をコピーして問い合わせにも使えます。実際に動かせるデモつき。">
+  <meta name="twitter:image" content="https://ai-sodate.github.io/img/works/ps-og.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Googleフォント（丸ゴシック・等幅） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <!-- 見た目はすべてこのCSSファイルに書く -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        <span>AI sodate lab<small>AI × IT × MONOZUKURI</small></span>
+      </a>
+      <!-- スマホのときだけ表示するメニューボタン -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-icon"></span><span class="visually-hidden">メニュー</span>
+      </button>
+      <nav class="global-nav" id="global-nav">
+        <a href="index.html">HOME</a>
+        <a href="works.html" aria-current="page">WORKS</a>
+        
+        <a href="manga.html">MANGA</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="work">
+      <header class="page-hero">
+        <div class="container page-hero-inner">
+          <a class="back-link" href="works.html">← 制作実績一覧へ戻る</a>
+          <p class="breadcrumb"><a href="index.html">HOME</a> / <a href="works.html">WORKS</a> / <a href="works.html">Webアプリ</a></p>
+          <p class="state">見本（実際に動かせるデモつき）</p>
+          <h1>料金シミュレーター（Webページ）</h1>
+          <p class="lead">ホームページに置く、料金の目安がその場でわかるページです。おそうじしたい場所を選ぶだけで、セット割・平日割・出張費をふくめた合計と内訳が出ます。電話で毎回同じ見積もりを答える手間を減らし、選んだ内容のまま問い合わせにつなげます。</p>
+          <ul class="tags"><li>Webアプリ</li><li>集客</li><li>業務効率化</li></ul>
+        </div>
+      </header>
+
+      <div class="container work-body">
+        <figure class="shot">
+          <img src="img/works/ps-og.jpg" alt="料金シミュレーターのパソコン画面とスマホ画面" width="1280" height="670">
+          <figcaption>メニューを選ぶと、料金の目安がすぐわかる</figcaption>
+        </figure>
+
+        <aside class="work-meta">
+          <dl>
+            <dt>形式</dt><dd>Webページ（HTML・CSS・JavaScript）＋料金表の設定ファイル</dd>
+            <dt>規模</dt><dd>メニュー8種類・オプション2種類、割引ルール3つ、地域3つ</dd>
+            <dt>制作時間</dt><dd>設計・画面・テストまで約1時間（AIと一緒に作成）</dd>
+            <dt>カテゴリ</dt><dd>Webアプリ</dd>
+          </dl>
+        </aside>
+
+        <div class="work-text">
+          <section>
+            <h2>想定した依頼</h2>
+            <p>「ホームページに、メニューを選ぶとその場で料金の目安が出るページを置きたい。電話で毎回同じ見積もりを答えていて手間がかかる。料金を変えたときに自分で直せるようにしてほしい」。ハウスクリーニング・サロン・リフォームなどのお店からのご相談を想定して作りました。</p>
+          </section>
+
+          <section>
+            <h2>作ったもの</h2>
+            <p>架空のハウスクリーニング店「おそうじ屋 ぴかぴか」の料金シミュレーターです。<strong>下のボタンから、実際に動かせます。</strong></p>
+            <p><a class="btn btn-primary" href="demo/price-sim/index.html" target="_blank" rel="noopener">デモを動かしてみる（別のタブで開きます）</a></p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/ps-pc.jpg" alt="パソコンで見た料金シミュレーター。左でエアコン2台、キッチン、浴室、トイレを選び、右に内訳と合計59,070円が出ている" width="1240" height="988" loading="lazy">
+              <figcaption>パソコン：選ぶたびに、右の内訳と合計がすぐ変わる</figcaption>
+            </figure>
+            <ul>
+              <li><strong>選ぶ：</strong>エアコン（台数）・キッチン・浴室・トイレ・洗面所・窓（枚数）・ベランダ、オプション（レンジフード・エプロン内部）</li>
+              <li><strong>割引と出張費：</strong>3か所以上でセット割10%、5か所以上で15%、平日は5%引き。地域ごとの出張費と、最低料金のルールも自動で計算</li>
+              <li><strong>内訳：</strong>何がいくら・割引・出張費・合計・作業時間の目安。「あと2か所でセット割15%引き」のような案内も</li>
+            </ul>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/ps-sp.jpg" alt="スマホで見た料金シミュレーターの3つの画面。場所を選ぶ、曜日と地域を選ぶ、内訳と合計" width="1240" height="830" loading="lazy">
+              <figcaption>スマホ：画面の下に合計がいつも見える</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>問い合わせにつなげる</h2>
+            <p>「この内容をコピー」を押すと、選んだ内容が内訳つきの文章になります。メールやLINEに貼ってそのまま送れるので、お店の人も内容を聞き直さずにすみます。メールのボタンでは、この文章が入った状態でメールが開きます。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/ps-copy.jpg" alt="コピーした文章の例。料金の目安、メニューごとの金額、割引、出張費、合計、希望の曜日" width="1240" height="520" loading="lazy">
+              <figcaption>選んだ内容が、そのまま問い合わせの文章に</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>料金の直し方</h2>
+            <p>メニューの名前と料金は、1つのファイル（price-table.js）にまとめています。メモ帳で開いて数字を書きかえ、保存するだけで、ページの料金が変わります。割引の割合や出張費も同じファイルで変えられます。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/ps-edit.jpg" alt="料金表のファイルの中身。メニューごとの料金の数字が黄色でしめされている" width="1240" height="460" loading="lazy">
+              <figcaption>料金表のファイル（作業時間の項目は省いて表示）</figcaption>
+            </figure>
+            <p><a class="btn btn-ghost" href="downloads/price-sim-sample.zip" download>見本のファイルをダウンロード（HTML・CSS・JavaScript・料金表、架空のお店）</a></p>
+          </section>
+
+          <section>
+            <h2>工夫した点</h2>
+            <ol>
+              <li><strong>計算を確かめた：</strong>手で計算した17通りと、別の方法で計算したランダムな40通り、あわせて57通りの組み合わせで自動テストをして、432か所すべて一致しました。</li>
+              <li><strong>スマホで使いやすい：</strong>ボタンを大きくし、画面の下にいつも合計を表示。内訳が見えているときは、下の帯がかくれます。</li>
+              <li><strong>お店の人が直せる：</strong>料金は1つのファイルの数字を変えるだけ。むずかしい設定やサーバーはいりません。</li>
+              <li><strong>どこにでも置ける：</strong>ファイルを置くだけで動くので、今のホームページにも、ペライチやWixなどのページからのリンク先にも使えます。</li>
+            </ol>
+          </section>
+
+          <section>
+            <h2>規模と制作時間</h2>
+            <ul>
+              <li>メニュー8種類・オプション2種類、割引ルール3つ（セット割2段階・平日割）、地域3つ、最低料金</li>
+              <li>制作：設計・画面・テストまで <strong>約1時間</strong>（AIと一緒に作成）</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>こんなご依頼にも対応できます</h2>
+            <ul>
+              <li>サロン・リフォーム・引っ越し・印刷などの、料金シミュレーターや見積もりページ</li>
+              <li>電話やメールでの見積もりの問い合わせを減らしたい</li>
+              <li>料金表を、自分で直せる形にしておきたい</li>
+            </ul>
+            <p><a class="btn btn-primary" href="contact.html">この作品について相談する</a></p>
+          </section>
+
+          <section>
+            <h2>注意</h2>
+            <p class="note-small">お店の名前・料金・電話番号・メールアドレスはすべて架空の見本です。表示される金額は目安で、デモで入力した内容はどこにも送られません。</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="container work-nav">
+        <a class="btn btn-ghost" href="works.html">← 制作実績一覧へ戻る</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- ===== フッター ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav><a href="index.html">HOME</a><a href="works.html">WORKS</a><a href="manga.html">MANGA</a><a href="contact.html">CONTACT</a></nav>
+      <small>&copy; 2026 AI sodate lab</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

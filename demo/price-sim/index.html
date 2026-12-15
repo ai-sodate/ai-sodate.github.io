@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>料金シミュレーター | おそうじ屋 ぴかぴか（見本）</title>
+  <meta name="description" content="ハウスクリーニングの料金の目安が、メニューを選ぶだけですぐわかります（見本・架空のお店）。">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <p class="shop"><span class="logo" aria-hidden="true">✦</span><span id="shop-name">おそうじ屋 ぴかぴか</span></p>
+      <h1>料金シミュレーター</h1>
+      <p class="lead">おそうじしたい場所を選ぶと、料金の目安がすぐわかります。</p>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <div class="steps">
+      <section class="step" aria-labelledby="h1s">
+        <h2 id="h1s"><span class="num">1</span>おそうじする場所</h2>
+        <p class="hint">3か所以上でセット割10%引き、5か所以上で15%引き</p>
+        <div id="items" class="items"></div>
+      </section>
+
+      <section class="step" aria-labelledby="h2s">
+        <h2 id="h2s"><span class="num">2</span>日にちと地域</h2>
+        <fieldset class="seg">
+          <legend>ご希望の曜日</legend>
+          <label><input type="radio" name="day" value="weekday"><span>平日<small>5%引き</small></span></label>
+          <label><input type="radio" name="day" value="holiday" checked><span>土日・祝日</span></label>
+        </fieldset>
+        <label class="field">お住まいの地域
+          <select id="area"></select>
+        </label>
+      </section>
+    </div>
+
+    <aside class="summary" aria-labelledby="hsum">
+      <div class="card">
+        <h2 id="hsum">料金の目安</h2>
+        <div id="result" aria-live="polite"></div>
+        <div class="actions">
+          <button type="button" id="copy" class="btn primary">この内容をコピー</button>
+          <a id="mail" class="btn">メールで問い合わせ</a>
+          <button type="button" id="print" class="btn">印刷・PDFで保存</button>
+          <button type="button" id="reset" class="btn link">はじめからやり直す</button>
+        </div>
+        <p id="copied" class="copied" role="status"></p>
+        <p class="note">※表示は目安です。汚れの具合や機種により、当日に変わることがあります。金額はすべて税込です。</p>
+      </div>
+    </aside>
+  </main>
+
+  <div class="bar" id="bar">
+    <div><span class="bar-label">料金の目安</span> <strong id="bar-total">0円</strong></div>
+    <a href="#hsum" class="btn primary small">内訳を見る</a>
+  </div>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><strong id="foot-name">おそうじ屋 ぴかぴか</strong>　<span id="foot-tel"></span>　<span id="foot-hours"></span></p>
+      <p class="small">このページは見本です。お店の名前・料金はすべて架空です。</p>
+    </div>
+  </footer>
+
+  <script src="price-table.js"></script>
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
