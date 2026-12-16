@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コードの宣言。日本語が文字化けしないように必ず先頭に置く -->
+  <meta charset="UTF-8">
+  <!-- スマホで画面幅に合わせて表示するための設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>パソコンの年末大掃除、フォルダの整理をAIに相談してみた | AI sodate lab</title>
+  <meta name="description" content="4コマ漫画のフォルダを、AIに相談しながら片づけた体験談。消してよいファイルの見分け方と、容量が約4分の1になった結果、消す前に考えたことをまとめました。">
+  <!-- SNSでリンクを共有したときのカード表示（OGP / Twitterカード） -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI sodate lab">
+  <meta property="og:title" content="パソコンの年末大掃除、フォルダの整理をAIに相談してみた | AI sodate lab">
+  <meta property="og:description" content="4コマ漫画のフォルダを、AIに相談しながら片づけた体験談。消してよいファイルの見分け方と、容量が約4分の1になった結果、消す前に考えたことをまとめました。">
+  <meta property="og:url" content="https://ai-sodate.github.io/article-pc-cleanup.html">
+  <meta property="og:image" content="https://ai-sodate.github.io/img/articles/article-pc-cleanup-thumb.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="パソコンの年末大掃除、フォルダの整理をAIに相談してみた | AI sodate lab">
+  <meta name="twitter:description" content="4コマ漫画のフォルダを、AIに相談しながら片づけた体験談。消してよいファイルの見分け方と、容量が約4分の1になった結果、消す前に考えたことをまとめました。">
+  <meta name="twitter:image" content="https://ai-sodate.github.io/img/articles/article-pc-cleanup-thumb.png">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Googleフォント（丸ゴシック・等幅） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <!-- 見た目はすべてこのCSSファイルに書く -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        <span>AI sodate lab<small>AI × IT × MONOZUKURI</small></span>
+      </a>
+      <!-- スマホのときだけ表示するメニューボタン -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-icon"></span><span class="visually-hidden">メニュー</span>
+      </button>
+      <nav class="global-nav" id="global-nav">
+        <a href="index.html">HOME</a>
+        <a href="works.html" aria-current="page">WORKS</a>
+        <a href="manga.html">MANGA</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <header class="page-hero">
+        <div class="container page-hero-inner">
+          <a class="back-link" href="works.html#writing">← 制作実績一覧へ戻る</a>
+          <p class="breadcrumb"><a href="index.html">HOME</a> / <a href="works.html">WORKS</a> / <a href="works.html#writing">ライティング</a></p>
+          <p class="state">2026.12.16 公開</p>
+          <h1>パソコンの年末大掃除、フォルダの整理をAIに相談してみた</h1>
+          <p class="lead">AIに相談しながら、パソコンの中の大掃除をしてみました。</p>
+          <ul class="tags"><li>ライティング</li><li>AI活用</li></ul>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="container prose">
+        <figure class="shot" style="grid-area: auto">
+          <img src="img/articles/article-pc-cleanup-thumb.png" alt="パソコンの年末大掃除、フォルダの整理をAIに相談してみた" width="1280" height="670">
+        </figure>
+        <section>
+          <h2>はじめに</h2>
+          <p>年末が近づくと、大掃除の季節です。部屋だけでなく、パソコンの中も片づけたいところ。私のパソコンでは、4コマ漫画「研究所のなかまたち」を作るときのファイルが、どんどん増えています。そこで今回は、AIに整理のしかたを相談しながら、パソコンの大掃除をしてみました。まずは1か所だけ、試しに片づけた結果をまとめます。</p>
+        </section>
+        <section>
+          <h2>今のパソコンの状態</h2>
+          <p>片づける対象は、4コマ漫画「研究所のなかまたち」のフォルダにしました。調べてみると、容量は644MB、ファイルは1,339個、フォルダは318個もありました。1話ごとに、台本、吹き出し、素案、ラフ、清書、完成、参考の7つのフォルダを作っているので、話が増えるたびにファイルも増えていきます。これからたくさん作品を作ることを考えると、もう少し容量を減らしたいと思いました。</p>
+          <figure class="shot" style="grid-area: auto; margin-top: 16px">
+            <img src="img/articles/pc-fig2-before.png" alt="今のパソコンの状態（図）" width="1280" height="670" loading="lazy">
+            <figcaption>今のパソコンの状態</figcaption>
+          </figure>
+        </section>
+        <section>
+          <h2>AIに整理のしかたを相談した</h2>
+          <p>AIに相談すると、消してもよいファイルの見分け方を教えてくれました。まず、ファイル名や拡張子だけで「いらない」と決めるのは危険だそうです。そのうえで、同じ画像の重複、古いバックアップ、古い書き出し画像など、消す候補になりやすいファイルと、その判断の目安を表にしてくれました。中でも「元データがあり、作り直せるなら削除候補」という考え方は、使えそうだと思いました。</p>
+          <figure class="shot" style="grid-area: auto; margin-top: 16px">
+            <img src="img/articles/pc-fig3-ai.png" alt="AIに整理のしかたを相談した（図）" width="1280" height="670" loading="lazy">
+            <figcaption>AIに整理のしかたを相談した</figcaption>
+          </figure>
+        </section>
+        <section>
+          <h2>実際に片づけてみた</h2>
+          <p>AIの答えを参考に、まずは第1話のフォルダを整理しました。台本、AIに頼んだプロンプト、完成品の画像だけを残して、それ以外は削除することにしました。7つあったフォルダは2つになり、ファイルは45個から10個に。容量は24.8MBから6.2MBへ、約4分の1まで減らすことができました。1話でこれだけ減るなら、全部の話を整理すれば、かなりすっきりしそうです。</p>
+          <figure class="shot" style="grid-area: auto; margin-top: 16px">
+            <img src="img/articles/pc-fig4-result.png" alt="実際に片づけてみた（図）" width="1280" height="670" loading="lazy">
+            <figcaption>実際に片づけてみた</figcaption>
+          </figure>
+        </section>
+        <section>
+          <h2>気をつけたこと</h2>
+          <p>今回は、途中で作った画像の大部分を削除しました。消す前に考えたのは「あとで作り直したくなったら、どうするか」です。台本と、AIに頼んだときのプロンプトが残っていれば、途中の画像はまた作ることができます。そう判断できたので、思い切って消すことにしました。AIの表にあった「作り直せるなら削除候補」という考え方を、そのまま使った形です。</p>
+          <figure class="shot" style="grid-area: auto; margin-top: 16px">
+            <img src="img/articles/pc-fig5-check.png" alt="気をつけたこと（図）" width="1280" height="670" loading="lazy">
+            <figcaption>気をつけたこと</figcaption>
+          </figure>
+        </section>
+        <section>
+          <h2>まとめ</h2>
+          <p>AIに相談すると、何を消してよいか、判断の目安をわかりやすく整理してくれました。ただ、最後に消すかどうかを決めるのは自分です。「作り直せるかどうか」を考えると、迷わずに判断できました。今回は第1話だけでしたが、ほかの話のフォルダも少しずつ整理していきたいと思います。年末の大掃除のついでに、パソコンの中も見直してみてはいかがでしょうか。</p>
+        </section>
+
+        <section>
+          <h2>制作メモ</h2>
+          <p class="note-small">段落の構成と文章の下書きはAI（Claude）と作り、各段落に自分の感想を入れて、1段落ずつ確認・修正しました。図もAIと一緒に作っています。</p>
+        </section>
+        </div>
+      </section>
+
+      <div class="container work-nav">
+        <a class="btn btn-ghost" href="works.html#writing">← 制作実績一覧へ戻る</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- ===== フッター ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav><a href="index.html">HOME</a><a href="works.html">WORKS</a><a href="manga.html">MANGA</a><a href="contact.html">CONTACT</a></nav>
+      <small>&copy; 2026 AI sodate lab</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
