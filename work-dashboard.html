@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コードの宣言。日本語が文字化けしないように必ず先頭に置く -->
+  <meta charset="UTF-8">
+  <!-- スマホで画面幅に合わせて表示するための設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>売上ダッシュボード（Excel・スプレッドシート） | AI sodate lab</title>
+  <meta name="description" content="複数店舗のお店の売上を、月と店舗を選ぶだけでグラフと大きな数字でひと目で見られるダッシュボードの見本です。関数だけで作るのでマクロなし。データを足すだけで更新され、Googleスプレッドシートでも動きます。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI sodate lab">
+  <meta property="og:title" content="売上ダッシュボード（Excel・スプレッドシート） | AI sodate lab">
+  <meta property="og:description" content="複数店舗のお店の売上を、月と店舗を選ぶだけでグラフと大きな数字でひと目で見られるダッシュボードの見本です。関数だけで作るのでマクロなし。データを足すだけで更新され、Googleスプレッドシートでも動きます。">
+  <meta property="og:url" content="https://ai-sodate.github.io/work-dashboard.html">
+  <meta property="og:image" content="https://ai-sodate.github.io/img/works/ds-og.jpg">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="売上ダッシュボード（Excel・スプレッドシート） | AI sodate lab">
+  <meta name="twitter:description" content="複数店舗のお店の売上を、月と店舗を選ぶだけでグラフと大きな数字でひと目で見られるダッシュボードの見本です。関数だけで作るのでマクロなし。データを足すだけで更新され、Googleスプレッドシートでも動きます。">
+  <meta name="twitter:image" content="https://ai-sodate.github.io/img/works/ds-og.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Googleフォント（丸ゴシック・等幅） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <!-- 見た目はすべてこのCSSファイルに書く -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        <span>AI sodate lab<small>AI × IT × MONOZUKURI</small></span>
+      </a>
+      <!-- スマホのときだけ表示するメニューボタン -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-icon"></span><span class="visually-hidden">メニュー</span>
+      </button>
+      <nav class="global-nav" id="global-nav">
+        <a href="index.html">HOME</a>
+        <a href="works.html" aria-current="page">WORKS</a>
+        
+        <a href="manga.html">MANGA</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="work">
+      <header class="page-hero">
+        <div class="container page-hero-inner">
+          <a class="back-link" href="works.html">← 制作実績一覧へ戻る</a>
+          <p class="breadcrumb"><a href="index.html">HOME</a> / <a href="works.html">WORKS</a> / <a href="works.html">Excel・データ整理</a></p>
+          <p class="state">見本（ダウンロードして動かせます）</p>
+          <h1>売上ダッシュボード（Excel・スプレッドシート）</h1>
+          <p class="lead">表ばかりで分かりにくい売上の集計を、1枚の画面にまとめました。「月」と「店舗」を選ぶだけで、今月の売上・前年との比較・売れ筋がひと目でわかります。店長会議でそのまま映せます。</p>
+          <ul class="tags"><li>Excel・データ整理</li><li>データの見える化</li><li>業務効率化</li></ul>
+        </div>
+      </header>
+
+      <div class="container work-body">
+        <figure class="shot">
+          <img src="img/works/ds-og.jpg" alt="売上ダッシュボードの画面。今月の売上、前年同月比、客単価、売れ筋No.1と、月別の売上のグラフ" width="1280" height="670">
+          <figcaption>月と店舗を選ぶだけで、売上がひと目でわかる</figcaption>
+        </figure>
+
+        <aside class="work-meta">
+          <dl>
+            <dt>形式</dt><dd>Excelのファイル（関数だけ・マクロなし）。Googleスプレッドシートでも動きます</dd>
+            <dt>規模</dt><dd>3店舗・12商品・1年分の売上明細 12,210行、グラフ3つ・ランキング・色分けの表</dd>
+            <dt>制作時間</dt><dd>設計・作成・確認まで約1時間（AIと一緒に作成）</dd>
+            <dt>カテゴリ</dt><dd>Excel・データ整理</dd>
+          </dl>
+        </aside>
+
+        <div class="work-text">
+          <section>
+            <h2>想定した依頼</h2>
+            <p>「毎月の売上をExcelで集計しているが、表ばかりで、どの店・どの商品が伸びているのか分かりにくい。データを貼るだけで、グラフで一目でわかる画面がほしい。店長会議でそのまま見せたい」。複数の店舗がある小売・飲食のお店からのご相談を想定して作りました。</p>
+          </section>
+
+          <section>
+            <h2>作ったもの</h2>
+            <p>架空のパン屋さん「ひだまりベーカリー」（駅前店・本店・モール店）の売上ダッシュボードです。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/ds-main.jpg" alt="売上ダッシュボード全体。上に月と店舗の選択、大きな数字4つ、月別の売上と分類別の割合のグラフ、店舗ごとの月別のグラフ、売れ筋ランキング、店舗×月の色分けの表" width="1240" height="1296" loading="lazy">
+              <figcaption>1枚の画面に、会議で見たい数字をまとめた（A4横1枚で印刷もできる）</figcaption>
+            </figure>
+            <ul>
+              <li><strong>大きな数字：</strong>今月の売上（前月比つき）・前年同月比・客単価（客数つき）・売れ筋No.1</li>
+              <li><strong>グラフ：</strong>月別の売上（今年と前年をくらべる）、分類別の割合（パン・焼き菓子・ケーキ・ドリンク）、店舗ごとの月別の売上</li>
+              <li><strong>表：</strong>売れ筋ランキング10、店舗×月の売上（色が濃いほど多い）</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>月と店舗を選ぶと、全部が切りかわる</h2>
+            <p>上の「月」と「店舗」を▼から選ぶと、大きな数字・グラフ・ランキングがすべて、その月・その店舗のものに変わります。「全店」を選べば3店舗の合計です。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/ds-switch.jpg" alt="12月・全店から3月・本店に切りかえた前後のダッシュボード。売上、前年同月比、客単価、グラフが変わっている" width="1240" height="469" loading="lazy">
+              <figcaption>「12月・全店」から「3月・本店」へ。数字もグラフも変わる</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>データは下に足すだけ</h2>
+            <p>レジから出した売上の一覧を「データ」シートのいちばん下に貼るだけで、ダッシュボードに反映されます。毎月の集計表を作りなおす必要はありません。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/ds-data.jpg" alt="売上データのシート。日付・店舗・分類・商品・単価・数量・金額の列があり、下に足した2行が色つきで示されている" width="1240" height="520" loading="lazy">
+              <figcaption>足した行も、自動で数字とグラフに入る</figcaption>
+            </figure>
+            <p>使い方は、ファイルの中の「使い方」シートに3つの手順でまとめています。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/ds-howto.jpg" alt="使い方の3つの手順。データを貼る、月と店舗を選ぶ、会議で見せる" width="1240" height="360" loading="lazy">
+              <figcaption>使い方は3つだけ</figcaption>
+            </figure>
+            <p><a class="btn btn-ghost" href="downloads/dashboard-sample.zip" download>見本のファイルをダウンロード（Excel、架空のお店のデータ入り）</a></p>
+          </section>
+
+          <section>
+            <h2>工夫した点</h2>
+            <ol>
+              <li><strong>数字を確かめた：</strong>12か月×4つの店舗の選び方、48通りすべてで、ダッシュボードの数字を別のプログラムで計算した答えと照らし合わせ、6,576か所すべて一致しました。</li>
+              <li><strong>マクロを使わない：</strong>関数だけで作っているので、会社のパソコンでマクロが止められていても動きます。Googleスプレッドシートに読みこんでも使えます。</li>
+              <li><strong>会議でそのまま使える：</strong>画面を映しても印刷しても見やすいように、A4横1枚に収まる配置にしました。前年や前月とのちがいも、数字の下に小さく出ます。</li>
+              <li><strong>お店の人が直せる：</strong>店舗や商品が増えたときは「設定」シートに名前を足すだけ。数字のもとは「集計用」シートにまとめ、画面のシートはさわらなくてすむようにしています。</li>
+            </ol>
+          </section>
+
+          <section>
+            <h2>規模と制作時間</h2>
+            <ul>
+              <li>3店舗・12商品・1年分の売上明細 12,210行（架空）、大きな数字4つ・グラフ3つ・ランキング10・色分けの表</li>
+              <li>制作：設計・作成・確認まで <strong>約1時間</strong>（AIと一緒に作成）</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>こんなご依頼にも対応できます</h2>
+            <ul>
+              <li>今使っている売上・在庫・問い合わせの表を、グラフで見られる画面にしたい</li>
+              <li>店長会議・営業会議で使う、毎月の数字のまとめを楽にしたい</li>
+              <li>GoogleのLooker Studio（無料のグラフ作成サービス）で、自動で更新される画面を作りたい</li>
+            </ul>
+            <p><a class="btn btn-primary" href="contact.html">この作品について相談する</a></p>
+          </section>
+
+          <section>
+            <h2>注意</h2>
+            <p class="note-small">お店の名前・売上・商品・客数などの数字は、すべて架空の見本です。</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="container work-nav">
+        <a class="btn btn-ghost" href="works.html">← 制作実績一覧へ戻る</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- ===== フッター ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav><a href="index.html">HOME</a><a href="works.html">WORKS</a><a href="manga.html">MANGA</a><a href="contact.html">CONTACT</a></nav>
+      <small>&copy; 2026 AI sodate lab</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
