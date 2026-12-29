@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- 文字コードの宣言。日本語が文字化けしないように必ず先頭に置く -->
+  <meta charset="UTF-8">
+  <!-- スマホで画面幅に合わせて表示するための設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ネットショップの商品データ整理（Excelマクロ） | AI sodate lab</title>
+  <meta name="description" content="仕入先3社の形がバラバラな商品一覧（118行）と在庫表を、ボタン1つで商品マスターと登録用CSVにそろえる、Excelマクロの見本です。品番の重なり・価格のけた違い・画像がないものなども自動で見つけます。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI sodate lab">
+  <meta property="og:title" content="ネットショップの商品データ整理（Excelマクロ） | AI sodate lab">
+  <meta property="og:description" content="仕入先3社の形がバラバラな商品一覧（118行）と在庫表を、ボタン1つで商品マスターと登録用CSVにそろえる、Excelマクロの見本です。品番の重なり・価格のけた違い・画像がないものなども自動で見つけます。">
+  <meta property="og:url" content="https://ai-sodate.github.io/work-product-data.html">
+  <meta property="og:image" content="https://ai-sodate.github.io/img/works/pd-og.jpg">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ネットショップの商品データ整理（Excelマクロ） | AI sodate lab">
+  <meta name="twitter:description" content="仕入先3社の形がバラバラな商品一覧（118行）と在庫表を、ボタン1つで商品マスターと登録用CSVにそろえる、Excelマクロの見本です。品番の重なり・価格のけた違い・画像がないものなども自動で見つけます。">
+  <meta name="twitter:image" content="https://ai-sodate.github.io/img/works/pd-og.jpg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Googleフォント（丸ゴシック・等幅） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <!-- 見た目はすべてこのCSSファイルに書く -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        <span>AI sodate lab<small>AI × IT × MONOZUKURI</small></span>
+      </a>
+      <!-- スマホのときだけ表示するメニューボタン -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-icon"></span><span class="visually-hidden">メニュー</span>
+      </button>
+      <nav class="global-nav" id="global-nav">
+        <a href="index.html">HOME</a>
+        <a href="works.html" aria-current="page">WORKS</a>
+        
+        <a href="manga.html">MANGA</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="work">
+      <header class="page-hero">
+        <div class="container page-hero-inner">
+          <a class="back-link" href="works.html">← 制作実績一覧へ戻る</a>
+          <p class="breadcrumb"><a href="index.html">HOME</a> / <a href="works.html">WORKS</a> / <a href="works.html#excel">Excel・データ整理</a></p>
+          <p class="state">見本（架空のお店）</p>
+          <h1>ネットショップの商品データ整理（Excelマクロ）</h1>
+          <p class="lead">仕入先ごとに形がちがう商品一覧を、毎回手で直してネットショップに登録していませんか。3社の一覧と在庫表を読みこんで、ボタン1つで「商品マスター」と「登録用CSV」にそろえるExcelを作りました。直したほうがいいところも一覧で出ます。</p>
+          <ul class="tags"><li>Excel・データ整理</li><li>VBA</li><li>ネットショップ</li></ul>
+        </div>
+      </header>
+
+      <div class="container work-body">
+        <figure class="shot">
+          <img src="img/works/pd-og.jpg" alt="形がバラバラな仕入先の一覧と、そろえた商品マスター" width="1280" height="670">
+          <figcaption>バラバラな一覧を、1つの商品マスターに</figcaption>
+        </figure>
+
+        <aside class="work-meta">
+          <dl>
+            <dt>形式</dt><dd>Excel（マクロつき .xlsm）。ボタン3つ（整える・登録用CSVを保存・結果を消す）</dd>
+            <dt>規模</dt><dd>仕入先3社・118行、在庫表・画像一覧、確認すること8種類</dd>
+            <dt>制作時間</dt><dd>設計・作成・確認まで約2時間（AIと一緒に作成）</dd>
+            <dt>カテゴリ</dt><dd>Excel・データ整理</dd>
+          </dl>
+        </aside>
+
+        <div class="work-text">
+          <section>
+            <h2>想定した依頼</h2>
+            <p>「仕入先から届く商品一覧が会社ごとにちがう形で、ネットショップに登録する前に毎回手で直している。品番の全角・半角や、税抜・税込のちがい、価格のまちがいで何度か失敗した。届いた一覧を貼るだけで登録用のデータになるようにしてほしい」。雑貨や食品などのネットショップからのご相談を想定して作りました。</p>
+          </section>
+
+          <section>
+            <h2>届く一覧は、3社とも形がバラバラ</h2>
+            <p>架空の生活雑貨のお店「暮らしの道具 しずく」が、3社から仕入れている想定です。A社は税抜で色とサイズが別の列、B社は全角の品番や半角カナがまざり色とサイズが1つの欄、C社は見出しが4行目にあって価格が「7,480円」の形です。ここに、わざと27か所のまちがいを入れました。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pd-before.jpg" alt="A社・B社・C社の商品一覧。列の並び・見出しの位置・品番や価格の書き方がそれぞれちがい、赤い枠はまちがいのあるところ" width="1361" height="813" loading="lazy">
+              <figcaption>赤い枠＝全角の品番、半角カナ、価格の書き忘れ、「円」つきの価格など</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>ボタン1つで、商品マスターに</h2>
+            <p>「▶ 整える」を押すと、見出しの名前で列を探して3社の一覧を読み、品番・商品名・価格・色・サイズ・カテゴリをそろえて1つの表にします。在庫表から在庫を、画像一覧から画像の名前を引いてきます。元のシートは書きかえません。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pd-master.jpg" alt="商品マスターの表。品番・商品名・カテゴリ・税込価格・在庫・色・サイズ・画像・公開・確認すること。公開しない行は赤、直すと安心な行は黄色" width="1371" height="520" loading="lazy">
+              <figcaption>赤＝公開しない、黄＝公開するが直すと安心</figcaption>
+            </figure>
+            <ul>
+              <li>品番：全角→半角、小文字→大文字、横棒→ハイフン、スペースを消す</li>
+              <li>価格：「7,480円」なども数字に。税抜は税込に（1円未満は切り捨て）</li>
+              <li>色とサイズ：「ホワイト/M」のように1つの欄に入っていても分ける</li>
+              <li>カテゴリ：「台所用品」「ｷｯﾁﾝ」など仕入先ごとの呼び方を、お店のカテゴリに読みかえる（読みかえの表は「設定」シートで足せます）</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>直すところが、一覧でわかる</h2>
+            <p>品番の重なり・価格がない・けた違いの可能性・カテゴリが見つからない・画像がないものは「公開しない」にして、どの会社の何行目かを一覧に出します。在庫表にない・在庫がマイナス・商品名が長すぎるものは、公開はしつつ「直すと安心」として知らせます。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pd-check.jpg" alt="確認が必要な一覧。仕入先・元の行・品番・商品名・確認すること・あつかい" width="1022" height="700" loading="lazy">
+              <figcaption>何を、どこで直せばいいかがすぐわかる</figcaption>
+            </figure>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pd-result.jpg" alt="結果のシート。読みこんだ行・登録・公開できる件数と、確認することごとの件数" width="892" height="598" loading="lazy">
+              <figcaption>118行を読みこみ、115件を登録、そのまま公開できるのは101件</figcaption>
+            </figure>
+          </section>
+
+          <section>
+            <h2>登録用CSVを保存</h2>
+            <p>「登録用CSVを保存」を押すと、このファイルと同じフォルダにCSV（UTF-8）ができます。色・サイズちがいをまとめる「親コード」もつけているので、ネットショップの一括登録の形に合わせやすくしています。</p>
+            <figure class="shot" style="grid-area: auto; margin-top: 16px">
+              <img src="img/works/pd-csv.jpg" alt="登録用CSVをメモ帳で開いたところ。商品コード・親コード・商品名・カテゴリ・価格・在庫・色・サイズ・画像・公開" width="1000" height="553" loading="lazy">
+              <figcaption>列の名前や順番は、お使いのショップに合わせて変えられます</figcaption>
+            </figure>
+            <p><a class="btn btn-ghost" href="downloads/product-data-sample.zip" download>見本のファイルをダウンロード（マクロつきExcel・使い方、架空のお店）</a></p>
+          </section>
+
+          <section>
+            <h2>工夫した点</h2>
+            <ol>
+              <li><strong>貼るだけで読める：</strong>列の順番や見出しの行の位置で決めず、見出しの名前で列を探すので、仕入先の一覧をそのまま貼れます。</li>
+              <li><strong>止めるものと知らせるものを分けた：</strong>お客さまに出るとまずいもの（価格・画像・カテゴリ）は公開しない、在庫などはあとで直せばよいものとして知らせるだけにしました。</li>
+              <li><strong>けた違いを見つける：</strong>同じ商品名の中でいちばん安いものの3倍以上、または5万円以上の価格を「けた違いの可能性」として出します。</li>
+              <li><strong>答え合わせをした：</strong>マクロとは別にPythonで正しい答えを作り、269項目を照らし合わせてすべて一致しました。わざと入れた27か所のまちがいも、すべて見つかっています。</li>
+            </ol>
+          </section>
+
+          <section>
+            <h2>規模と制作時間</h2>
+            <ul>
+              <li>Excel（マクロつき）1ファイル：元のデータ5シート、設定、出力4シート</li>
+              <li>制作：設計・作成・確認まで <strong>約2時間</strong>（AIと一緒に作成）</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>こんなご依頼にも対応できます</h2>
+            <ul>
+              <li>仕入先や部署ごとにちがう形の一覧を、1つの表にまとめたい</li>
+              <li>ネットショップやモールの一括登録用のCSVを、毎回手で作っている</li>
+              <li>商品データのまちがい（重なり・価格・画像の抜け）を登録前に見つけたい</li>
+            </ul>
+            <p><a class="btn btn-primary" href="contact.html">この作品について相談する</a></p>
+          </section>
+
+          <section>
+            <h2>注意</h2>
+            <p class="note-small">お店・仕入先・商品・価格・在庫は、すべて架空の見本です。</p>
+          </section>
+        </div>
+      </div>
+
+      <div class="container work-nav">
+        <a class="btn btn-ghost" href="works.html">← 制作実績一覧へ戻る</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- ===== フッター ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav><a href="index.html">HOME</a><a href="works.html">WORKS</a><a href="manga.html">MANGA</a><a href="contact.html">CONTACT</a></nav>
+      <small>&copy; 2026 AI sodate lab</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
