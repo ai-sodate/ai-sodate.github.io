@@ -798,3 +798,15 @@ a.upd:focus-visible { outline: 2px solid var(--color-leaf); outline-offset: 2px;
 .manga-logo { margin: 0; }
 .manga-logo img { display: block; width: min(420px, 100%); height: auto; }
 .manga-logo .hero-sub { font-size: 18px; color: var(--color-leaf); margin-top: 6px; }
+
+/* ===== HOME：漫画・YouTube・note の3つの柱 ===== */
+.pillars { display: grid; gap: 20px; }
+@media (min-width: 860px) { .pillars { grid-template-columns: repeat(3, 1fr); } }
+.pillar { display: grid; gap: 10px; align-content: start; padding: 16px; background: #fff; border: 1px solid var(--color-line); border-radius: 14px; text-decoration: none; color: inherit; }
+.pillar:hover { border-color: var(--color-brand); }
+.pillar h3 { font-size: 18px; line-height: 1.5; }
+.pillar p { font-size: 14px; line-height: 1.7; }
+.pillar .state { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; color: var(--color-leaf); }
+.pillar .thumb-img, .pillar .manga-thumb { width: 100%; height: auto; aspect-ratio: 1280 / 670; object-fit: cover; border-radius: 8px; }
+.pillar .btn { justify-self: start; }
+.pillar-ph { aspect-ratio: 1280 / 670; border-radius: 8px; background: var(--color-soft); display: grid; place-items: center; color: var(--color-brand); font-weight: 700; letter-spacing: .1em; }
